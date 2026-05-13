@@ -67,9 +67,9 @@ export default function Deck() {
       </AnimatePresence>
 
       {/* Progress bar */}
-      <div className="pointer-events-none absolute bottom-0 left-0 right-0 z-50 h-1 bg-white/5">
+      <div className="pointer-events-none absolute bottom-0 left-0 right-0 z-50 h-1.5 bg-slate-100">
         <motion.div
-          className="h-full bg-gradient-to-r from-blue-500 via-purple-500 to-amber-500"
+          className="h-full gradient-bar"
           initial={false}
           animate={{ width: `${((index + 1) / slides.length) * 100}%` }}
           transition={{ duration: 0.4, ease: "easeOut" }}
@@ -77,7 +77,7 @@ export default function Deck() {
       </div>
 
       {/* Slide counter + nav hint */}
-      <div className="pointer-events-none absolute bottom-4 right-6 z-50 flex items-center gap-3 text-xs text-white/40">
+      <div className="pointer-events-none absolute bottom-4 right-6 z-50 flex items-center gap-3 text-xs text-slate-400">
         <span className="font-mono tabular-nums">
           {String(index + 1).padStart(2, "0")} /{" "}
           {String(slides.length).padStart(2, "0")}
