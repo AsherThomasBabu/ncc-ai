@@ -1,36 +1,47 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# NCC AI Session — Presentation Deck
 
-## Getting Started
+Visual, keyboard-driven Next.js presentation for the IBM lecture to 500 Naval NCC cadets.
 
-First, run the development server:
+**Topic:** Latest Trends in AI
+**Venue:** Lisieux English School, Vaikom · 13 May 2026 · 11:30–12:30
+
+## Run it
 
 ```bash
+npm install
+npm install framer-motion
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Then open http://localhost:3000 and press **F** for fullscreen.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Controls
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+| Key | Action |
+| --- | --- |
+| `→` / `Space` / `Enter` | Next slide |
+| `←` | Previous slide |
+| `Home` / `End` | First / last slide |
+| `F` | Toggle fullscreen |
+| Click right side of screen | Next |
+| Click left edge | Previous |
 
-## Learn More
+## Deck structure (22 slides, ~60 min)
 
-To learn more about Next.js, take a look at the following resources:
+1. Title
+2. Hook — "Who used AI this week?"
+3. Agenda
+4–7. Chapter 1 · What is AI (Narrow vs General, LLMs as autocomplete, India in AI)
+8–13. Chapter 2 · Five Trends (GenAI, Agents, Defence, Everyday India, Edge AI)
+14. Chapter 3 · Live Demo
+15–17. Chapter 4 · Risks, Deepfakes, Ethics
+18–20. Chapter 5 · What You Can Do, Learning Resources, The One Takeaway
+21. Q&A
+22. Thanks
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## Speaker tips
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+- Slides are visual-heavy by design. The room is 500 cadets — don't read them.
+- The Live Demo slide has 4 backup prompts. Test your internet at the venue first.
+- The Ethics slide ("AI is a tool, like any weapon") is your applause line for the cadets.
+# ncc-ai
