@@ -45,3 +45,4 @@ Then open http://localhost:3000 and press **F** for fullscreen.
 - The Live Demo slide has 4 backup prompts. Test your internet at the venue first.
 - The Ethics slide ("AI is a tool, like any weapon") is your applause line for the cadets.
 # ncc-ai
+# ncc-ai
